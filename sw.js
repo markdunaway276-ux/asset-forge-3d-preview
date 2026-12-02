@@ -1,8 +1,8 @@
 
-const key = 'forge-shell-a73d15a0d098f24b'
+const key = 'forge-shell-b781691c2fb71c81'
 self.addEventListener('install', event => {
   self.skipWaiting()
-  event.waitUntil(caches.open(key).then(cache => cache.addAll(["./","./index.html","./manifest.webmanifest","./pwa-icon.svg","./assets/index-gu5UQQ4S.js","./assets/forge-scene-ZMrPz8Bf.js","./assets/library-preview-DrQaTEQ8.js","./assets/module-uvUhLKWS.js","./assets/index-DHOAfUUT.css","./assets/optimization-worker-VRttWKrs.js"])))
+  event.waitUntil(caches.open(key).then(cache => cache.addAll(["./","./index.html","./manifest.webmanifest","./pwa-icon.svg","./assets/index-D4PNgP4S.js","./assets/forge-scene-DwmSzuLl.js","./assets/library-preview-Begw-HKl.js","./assets/module-uvUhLKWS.js","./assets/index-DHOAfUUT.css","./assets/optimization-worker-VRttWKrs.js"])))
 })
 self.addEventListener('activate', event => event.waitUntil(Promise.all([
   caches.keys().then(keys => Promise.all(keys.filter(name => name.startsWith('forge-shell-') && name !== key).map(name => caches.delete(name)))),
