@@ -1,1 +1,1 @@
-{"name":"Asset Forge 3D","short_name":"Asset Forge","start_url":"/","display":"standalone","background_color":"#17191e","theme_color":"#17191e","icons":[{"src":"/pwa-icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"Asset Forge 3D","short_name":"Asset Forge","start_url":"./","scope":"./","display":"standalone","background_color":"#17191e","theme_color":"#17191e","icons":[{"src":"./pwa-icon.svg","sizes":"any","type":"image/svg+xml"}]}
